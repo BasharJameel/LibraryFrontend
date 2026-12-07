@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>المطليات | متجر بشار</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous"
+    />
+
+    <style>
+      .school-subcategories a i {
+        display: block;
+        font-size: 32px;
+        color: #f3d27a;
+        margin-bottom: 10px;
+      }
+
+      .school-subcategories a:hover i {
+        color: #f3d27a;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div class="container">
+        <a href="index.html" class="logo">
+          <span class="logo-ar">متجر بشار</span>
+          <span class="logo-en">BASHAR STORE</span>
+        </a>
+
+        <button class="menu-btn" onclick="openMenu()">☰</button>
+
+        <nav class="side-menu" id="sideMenu">
+          <button class="close-btn" onclick="closeMenu()">×</button>
+
+          <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="best-sellers.html">الأكثر مبيعًا</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+            <li><a href="login.html">تسجيل الدخول</a></li>
+            <li>
+              <a href="register.html" class="register-link">إنشاء حساب</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="category-page">
+        <div class="section-title">
+          <h2>قسم الهدايا</h2>
+          <p>
+            اكتشف مجموعة متنوعة من الهدايا المناسبة لمختلف المناسبات والأذواق
+          </p>
+        </div>
+
+        <!-- التصنيفات الفرعية -->
+
+        <div class="school-subcategories">
+          <a href="#rings"
+            ><i class="fa-solid fa-gem"></i><span>الخواتم</span></a
+          >
+          <a href="#bracelets"
+            ><i class="fa-solid fa-link"></i><span>الأساور</span></a
+          >
+          <a href="#chains"
+            ><i class="fa-solid fa-link"></i><span>السلاسل</span></a
+          >
+          <a href="#earrings"
+            ><i class="fa-solid fa-circle"></i><span>الأقراط</span></a
+          >
+          <a href="#sets"
+            ><i class="fa-solid fa-crown"></i><span>الأطقم</span></a
+          >
+          <a href="#accessories"
+            ><i class="fa-solid fa-star"></i><span>الإكسسوارات المطلية</span></a
+          >
+        </div>
+
+        <section class="category-products">
+          <section class="category-product-section">
+            <div class="category-section-title" id="rings">
+              <h2>الخواتم</h2>
+            </div>
+
+            <div class="category-products-container">
+              <button
+                class="category-slider-btn"
+                onclick="moveCategoryProducts('occasionsProducts', -1)"
+                aria-label="المنتجات السابقة"
+              >
+                &#10094;
+              </button>
+
+              <div class="category-products-grid" id="occasionsProducts">
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="صندوق هدايا فاخر" />
+                  <h3>خاتم مطلي بالذهب</h3>
+                  <p>منتج مميز من قسم الخواتم</p>
+                  <span class="badge badge-price">1,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="باقة هدايا مميزة" />
+                  <h3>خاتم بتصميم ناعم</h3>
+                  <p>منتج مميز من قسم الخواتم</p>
+                  <span class="badge badge-price">1,500 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="كوب هدية أنيق" />
+                  <h3>خاتم مزين بحجر</h3>
+                  <p>منتج مميز من قسم الخواتم</p>
+                  <span class="badge badge-price">2,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="علبة شوكولاتة فاخرة" />
+                  <h3>خاتم كلاسيكي مطلي</h3>
+                  <p>منتج مميز من قسم الخواتم</p>
+                  <span class="badge badge-price">2,500 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="مجموعة هدايا صغيرة" />
+                  <h3>خاتم مزدوج التصميم</h3>
+                  <p>منتج مميز من قسم الخواتم</p>
+                  <span class="badge badge-price">3,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="سلة هدايا مميزة" />
+                  <h3>خاتم أنيق للمناسبات</h3>
+                  <p>منتج مميز من قسم الخواتم</p>
+                  <span class="badge badge-price">3,500 ريال</span>
+                </div>
+              </div>
+
+              <button
+                class="category-slider-btn"
+                onclick="moveCategoryProducts('occasionsProducts', 1)"
+                aria-label="المنتجات التالية"
+              >
+                &#10095;
+              </button>
+            </div>
+          </section>
+
+          <section class="category-product-section">
+            <div class="category-section-title" id="bracelets">
+              <h2>الأساور</h2>
+            </div>
+
+            <div class="category-products-container">
+              <button
+                class="category-slider-btn"
+                onclick="moveCategoryProducts('womenGiftsProducts', -1)"
+                aria-label="المنتجات السابقة"
+              >
+                &#10094;
+              </button>
+
+              <div class="category-products-grid" id="womenGiftsProducts">
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="محفظة نسائية أنيقة" />
+                  <h3>سوار مطلي بالذهب</h3>
+                  <p>منتج مميز من قسم الأساور</p>
+                  <span class="badge badge-price">1,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="مرآة هدية صغيرة" />
+                  <h3>سوار ناعم وأنيق</h3>
+                  <p>منتج مميز من قسم الأساور</p>
+                  <span class="badge badge-price">1,500 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="علبة إكسسوارات" />
+                  <h3>سوار مزين بتفاصيل جميلة</h3>
+                  <p>منتج مميز من قسم الأساور</p>
+                  <span class="badge badge-price">2,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="كوب بتصميم أنيق" />
+                  <h3>سوار سلسلة مطلي</h3>
+                  <p>منتج مميز من قسم الأساور</p>
+                  <span class="badge badge-price">2,500 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="دفتر ملاحظات أنيق" />
+                  <h3>سوار كلاسيكي</h3>
+                  <p>منتج مميز من قسم الأساور</p>
+                  <span class="badge badge-price">3,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="طقم هدايا نسائي" />
+                  <h3>سوار متعدد الطبقات</h3>
+                  <p>منتج مميز من قسم الأساور</p>
+                  <span class="badge badge-price">3,500 ريال</span>
+                </div>
+              </div>
+
+              <button
+                class="category-slider-btn"
+                onclick="moveCategoryProducts('womenGiftsProducts', 1)"
+                aria-label="المنتجات التالية"
+              >
+                &#10095;
+              </button>
+            </div>
+          </section>
+
+          <section class="category-product-section">
+            <div class="category-section-title" id="chains">
+              <h2>السلاسل</h2>
+            </div>
+
+            <div class="category-products-container">
+              <button
+                class="category-slider-btn"
+                onclick="moveCategoryProducts('menGiftsProducts', -1)"
+                aria-label="المنتجات السابقة"
+              >
+                &#10094;
+              </button>
+
+              <div class="category-products-grid" id="menGiftsProducts">
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="محفظة رجالية" />
+                  <h3>سلسلة ذهبية مطلية</h3>
+                  <p>منتج مميز من قسم السلاسل</p>
+                  <span class="badge badge-price">1,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="حامل بطاقات أنيق" />
+                  <h3>سلسلة ناعمة</h3>
+                  <p>منتج مميز من قسم السلاسل</p>
+                  <span class="badge badge-price">1,500 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="كوب بتصميم رجالي" />
+                  <h3>سلسلة بتعليقة</h3>
+                  <p>منتج مميز من قسم السلاسل</p>
+                  <span class="badge badge-price">2,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="دفتر ملاحظات رجالي" />
+                  <h3>سلسلة كلاسيكية</h3>
+                  <p>منتج مميز من قسم السلاسل</p>
+                  <span class="badge badge-price">2,500 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="طقم مكتبي أنيق" />
+                  <h3>سلسلة بطبقتين</h3>
+                  <p>منتج مميز من قسم السلاسل</p>
+                  <span class="badge badge-price">3,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="طقم هدايا رجالي" />
+                  <h3>سلسلة فاخرة</h3>
+                  <p>منتج مميز من قسم السلاسل</p>
+                  <span class="badge badge-price">3,500 ريال</span>
+                </div>
+              </div>
+
+              <button
+                class="category-slider-btn"
+                onclick="moveCategoryProducts('menGiftsProducts', 1)"
+                aria-label="المنتجات التالية"
+              >
+                &#10095;
+              </button>
+            </div>
+          </section>
+
+          <section class="category-product-section">
+            <div class="category-section-title" id="earrings">
+              <h2>الأقراط</h2>
+            </div>
+
+            <div class="category-products-container">
+              <button
+                class="category-slider-btn"
+                onclick="moveCategoryProducts('babyGiftsProducts', -1)"
+                aria-label="المنتجات السابقة"
+              >
+                &#10094;
+              </button>
+
+              <div class="category-products-grid" id="babyGiftsProducts">
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="طقم مواليد لطيف" />
+                  <h3>أقراط مطلية بالذهب</h3>
+                  <p>منتج مميز من قسم الأقراط</p>
+                  <span class="badge badge-price">1,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="بطانية أطفال" />
+                  <h3>أقراط دائرية</h3>
+                  <p>منتج مميز من قسم الأقراط</p>
+                  <span class="badge badge-price">1,500 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="لعبة أطفال بسيطة" />
+                  <h3>أقراط ناعمة</h3>
+                  <p>منتج مميز من قسم الأقراط</p>
+                  <span class="badge badge-price">2,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="حقيبة مواليد" />
+                  <h3>أقراط مزينة بحجر</h3>
+                  <p>منتج مميز من قسم الأقراط</p>
+                  <span class="badge badge-price">2,500 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="علبة هدايا للمواليد" />
+                  <h3>أقراط كلاسيكية</h3>
+                  <p>منتج مميز من قسم الأقراط</p>
+                  <span class="badge badge-price">3,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="مجموعة هدايا أطفال" />
+                  <h3>أقراط للمناسبات</h3>
+                  <p>منتج مميز من قسم الأقراط</p>
+                  <span class="badge badge-price">3,500 ريال</span>
+                </div>
+              </div>
+
+              <button
+                class="category-slider-btn"
+                onclick="moveCategoryProducts('babyGiftsProducts', 1)"
+                aria-label="المنتجات التالية"
+              >
+                &#10095;
+              </button>
+            </div>
+          </section>
+
+          <section class="category-product-section">
+            <div class="category-section-title" id="sets">
+              <h2>الأطقم</h2>
+            </div>
+
+            <div class="category-products-container">
+              <button
+                class="category-slider-btn"
+                onclick="moveCategoryProducts('officeGiftsProducts', -1)"
+                aria-label="المنتجات السابقة"
+              >
+                &#10094;
+              </button>
+
+              <div class="category-products-grid" id="officeGiftsProducts">
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="دفتر ملاحظات فاخر" />
+                  <h3>طقم قلادة وأقراط</h3>
+                  <p>منتج مميز من قسم الأطقم</p>
+                  <span class="badge badge-price">1,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="قلم هدية أنيق" />
+                  <h3>طقم خاتم وسوار</h3>
+                  <p>منتج مميز من قسم الأطقم</p>
+                  <span class="badge badge-price">1,500 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="منظم مكتب" />
+                  <h3>طقم مجوهرات مطلي</h3>
+                  <p>منتج مميز من قسم الأطقم</p>
+                  <span class="badge badge-price">2,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="حامل أقلام" />
+                  <h3>طقم كلاسيكي</h3>
+                  <p>منتج مميز من قسم الأطقم</p>
+                  <span class="badge badge-price">2,500 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="مفكرة مكتبية" />
+                  <h3>طقم ناعم</h3>
+                  <p>منتج مميز من قسم الأطقم</p>
+                  <span class="badge badge-price">3,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="طقم مكتبي فاخر" />
+                  <h3>طقم للمناسبات</h3>
+                  <p>منتج مميز من قسم الأطقم</p>
+                  <span class="badge badge-price">3,500 ريال</span>
+                </div>
+              </div>
+
+              <button
+                class="category-slider-btn"
+                onclick="moveCategoryProducts('officeGiftsProducts', 1)"
+                aria-label="المنتجات التالية"
+              >
+                &#10095;
+              </button>
+            </div>
+          </section>
+
+          <section class="category-product-section">
+            <div class="category-section-title" id="accessories">
+              <h2>الإكسسوارات المطلية</h2>
+            </div>
+
+            <div class="category-products-container">
+              <button
+                class="category-slider-btn"
+                onclick="moveCategoryProducts('giftWrappingProducts', -1)"
+                aria-label="المنتجات السابقة"
+              >
+                &#10094;
+              </button>
+
+              <div class="category-products-grid" id="giftWrappingProducts">
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="تغليف هدايا فاخر" />
+                  <h3>بروش مطلي</h3>
+                  <p>منتج مميز من قسم الإكسسوارات المطلية</p>
+                  <span class="badge badge-price">1,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="تغليف هدايا بسيط" />
+                  <h3>مشبك شعر أنيق</h3>
+                  <p>منتج مميز من قسم الإكسسوارات المطلية</p>
+                  <span class="badge badge-price">1,500 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="علبة هدايا أنيقة" />
+                  <h3>سلسلة مفاتيح مطلية</h3>
+                  <p>منتج مميز من قسم الإكسسوارات المطلية</p>
+                  <span class="badge badge-price">2,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="كيس هدايا مميز" />
+                  <h3>تعليقة حقيبة</h3>
+                  <p>منتج مميز من قسم الإكسسوارات المطلية</p>
+                  <span class="badge badge-price">2,500 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="شريط هدايا فاخر" />
+                  <h3>ميدالية أنيقة</h3>
+                  <p>منتج مميز من قسم الإكسسوارات المطلية</p>
+                  <span class="badge badge-price">3,000 ريال</span>
+                </div>
+                <div class="product-card">
+                  <img src="../img/books.jpg" alt="تغليف مناسبات مميز" />
+                  <h3>إكسسوار شعر</h3>
+                  <p>منتج مميز من قسم الإكسسوارات المطلية</p>
+                  <span class="badge badge-price">3,500 ريال</span>
+                </div>
+              </div>
+              <button
+                class="category-slider-btn"
+                onclick="moveCategoryProducts('giftWrappingProducts', 1)"
+                aria-label="المنتجات التالية"
+              >
+                &#10095;
+              </button>
+            </div>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>متجر بشار</h3>
+
+          <p>
+            متجر متنوع يوفر مجموعة من المنتجات التي تناسب احتياجاتكم اليومية.
+          </p>
+        </div>
+
+        <div class="footer-column">
+          <h3>روابط سريعة</h3>
+
+          <a href="index.html">الرئيسية</a>
+          <a href="best-sellers.html">الأكثر مبيعًا</a>
+          <a href="contact.html">تواصل معنا</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>أقسام المتجر</h3>
+
+          <a href="school.html">الأدوات المدرسية</a>
+          <a href="beauty.html">التجميل</a>
+          <a href="perfumes.html">العطور والبخور</a>
+          <a href="gifts.html">الهدايا</a>
+          <a href="watches.html">المطليات والساعات</a>
+          <a href="games.html">الألعاب</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>تواصل معنا</h3>
+
+          <p style="direction: ltr">
+            770 000 867
+            <i class="fa-solid fa-phone"></i>
+          </p>
+
+          <p>
+            <i class="fa-solid fa-location-dot"></i>
+            صنعاء-شملان امام بنك الكريمي
+          </p>
+
+          <div class="social-icons">
+            <a href="#">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+
+            <a href="#">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+            <a href="#">
+              <i class="fa-brands fa-facebook-messenger"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 متجر بشار | جميع الحقوق محفوظة</p>
+      </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>

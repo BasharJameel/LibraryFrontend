@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>العطور والبخور | متجر بشار</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-ar">متجر بشار</span>
+                <span class="logo-en">BASHAR STORE</span>
+            </a>
+
+            <button class="menu-btn" onclick="openMenu()">☰</button>
+
+            <nav class="side-menu" id="sideMenu">
+                <button class="close-btn" onclick="closeMenu()">×</button>
+
+                <ul class="nav-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="best-sellers.html">الأكثر مبيعًا</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                    <li><a href="login.html">تسجيل الدخول</a></li>
+                    <li><a href="register.html" class="register-link">إنشاء حساب</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <section class="category-page">
+
+            <div class="section-title">
+                <h2>قسم العطور والبخور</h2>
+                <p>اكتشف مجموعة متنوعة من العطور والبخور وملطفات الجو بروائح مميزة</p>
+            </div>
+
+            <!-- التصنيفات الفرعية -->
+
+            <div class="school-subcategories">
+
+                <a href="#men-perfumes">
+                    <i class="fa-solid fa-spray-can-sparkles"></i>
+                    <span>العطور الرجالية</span>
+                </a>
+
+                <a href="#women-perfumes">
+                    <i class="fa-solid fa-spray-can-sparkles"></i>
+                    <span>العطور النسائية</span>
+                </a>
+
+                <a href="#incense">
+                    <i class="fa-solid fa-fire"></i>
+                    <span>البخور</span>
+                </a>
+
+                <a href="#air-fresheners">
+                    <i class="fa-solid fa-wind"></i>
+                    <span>ملطفات الجو</span>
+                </a>
+
+            </div>
+
+
+            <section class="category-products">
+
+             
+
+                <section class="category-product-section">
+
+                    <div class="category-section-title" id="men-perfumes">
+                       
+                    </div>
+
+                    <div class="category-products-container">
+
+                        <button class="category-slider-btn"
+                            onclick="moveCategoryProducts('menPerfumesProducts', -1)"
+                            aria-label="المنتجات السابقة">
+                            &#10094;
+                        </button>
+
+                        <div class="category-products-grid" id="menPerfumesProducts">
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="Dior Sauvage">
+                                <h3>Dior Sauvage</h3>
+                                <p>عطر رجالي منعش وأنيق</p>
+                                <span class="badge badge-price">4,500 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="Bleu de Chanel">
+                                <h3>Bleu de Chanel</h3>
+                                <p>عطر رجالي بطابع فاخر ومنعش</p>
+                                <span class="badge badge-price">5,000 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="Acqua di Giò">
+                                <h3>Acqua di Giò</h3>
+                                <p>عطر منعش مناسب للاستخدام اليومي</p>
+                                <span class="badge badge-price">4,000 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="1 Million">
+                                <h3>1 Million</h3>
+                                <p>عطر رجالي مميز للمناسبات</p>
+                                <span class="badge badge-price">4,500 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="Hugo Boss Bottled">
+                                <h3>Hugo Boss Bottled</h3>
+                                <p>عطر أنيق للاستخدام اليومي</p>
+                                <span class="badge badge-price">3,500 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="Versace Eros">
+                                <h3>Versace Eros</h3>
+                                <p>عطر رجالي برائحة مميزة</p>
+                                <span class="badge badge-price">4,000 ريال</span>
+                            </div>
+
+                        </div>
+
+                        <button class="category-slider-btn"
+                            onclick="moveCategoryProducts('menPerfumesProducts', 1)"
+                            aria-label="المنتجات التالية">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </section>
+
+
+
+
+                <section class="category-product-section">
+
+                    <div class="category-section-title" id="women-perfumes">
+                        <h2>العطور النسائية</h2>
+                    </div>
+
+                    <div class="category-products-container">
+
+                        <button class="category-slider-btn"
+                            onclick="moveCategoryProducts('womenPerfumesProducts', -1)"
+                            aria-label="المنتجات السابقة">
+                            &#10094;
+                        </button>
+
+                        <div class="category-products-grid" id="womenPerfumesProducts">
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="Dior J'adore">
+                                <h3>Dior J'adore</h3>
+                                <p>عطر نسائي أنيق برائحة ناعمة</p>
+                                <span class="badge badge-price">5,000 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="Coco Mademoiselle">
+                                <h3>Coco Mademoiselle</h3>
+                                <p>عطر نسائي فاخر ومميز</p>
+                                <span class="badge badge-price">4,500 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="La Vie Est Belle">
+                                <h3>La Vie Est Belle</h3>
+                                <p>عطر نسائي برائحة جميلة وحلوة</p>
+                                <span class="badge badge-price">4,000 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="Good Girl">
+                                <h3>Good Girl</h3>
+                                <p>عطر نسائي مميز للمناسبات</p>
+                                <span class="badge badge-price">4,500 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="Versace Bright Crystal">
+                                <h3>Versace Bright Crystal</h3>
+                                <p>عطر نسائي منعش وناعم</p>
+                                <span class="badge badge-price">3,500 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="Armani Sì">
+                                <h3>Armani Sì</h3>
+                                <p>عطر نسائي أنيق برائحة مميزة</p>
+                                <span class="badge badge-price">4,500 ريال</span>
+                            </div>
+
+                        </div>
+
+                        <button class="category-slider-btn"
+                            onclick="moveCategoryProducts('womenPerfumesProducts', 1)"
+                            aria-label="المنتجات التالية">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </section>
+
+
+
+                <section class="category-product-section">
+
+                    <div class="category-section-title" id="incense">
+                        <h2>البخور</h2>
+                    </div>
+
+                    <div class="category-products-container">
+
+                        <button class="category-slider-btn"
+                            onclick="moveCategoryProducts('incenseProducts', -1)"
+                            aria-label="المنتجات السابقة">
+                            &#10094;
+                        </button>
+
+                        <div class="category-products-grid" id="incenseProducts">
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="بخور العود الملكي">
+                                <h3>بخور العود الملكي</h3>
+                                <p>رائحة عود فاخرة ومميزة</p>
+                                <span class="badge badge-price">5,000 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="بخور العود الشرقي">
+                                <h3>بخور العود الشرقي</h3>
+                                <p>رائحة شرقية دافئة</p>
+                                <span class="badge badge-price">4,500 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="بخور المسك">
+                                <h3>بخور المسك</h3>
+                                <p>مزيج عطري برائحة المسك</p>
+                                <span class="badge badge-price">3,500 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="بخور فاخر">
+                                <h3>بخور فاخر</h3>
+                                <p>رائحة مميزة للمناسبات</p>
+                                <span class="badge badge-price">4,000 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="بخور المنزل">
+                                <h3>بخور المنزل</h3>
+                                <p>رائحة عطرة لتعطير المنزل</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="بخور المناسبات">
+                                <h3>بخور المناسبات</h3>
+                                <p>رائحة شرقية مميزة</p>
+                                <span class="badge badge-price">3,500 ريال</span>
+                            </div>
+
+                        </div>
+
+                        <button class="category-slider-btn"
+                            onclick="moveCategoryProducts('incenseProducts', 1)"
+                            aria-label="المنتجات التالية">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ملطفات الجو -->
+
+                <section class="category-product-section">
+
+                    <div class="category-section-title" id="air-fresheners">
+                        <h2>ملطفات الجو</h2>
+                    </div>
+
+                    <div class="category-products-container">
+
+                        <button class="category-slider-btn"
+                            onclick="moveCategoryProducts('airFreshenersProducts', -1)"
+                            aria-label="المنتجات السابقة">
+                            &#10094;
+                        </button>
+
+                        <div class="category-products-grid" id="airFreshenersProducts">
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="ملطف جو بالورد">
+                                <h3>ملطف جو بالورد</h3>
+                                <p>رائحة ورد منعشة للمنزل</p>
+                                <span class="badge badge-price">2,000 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="ملطف جو باللافندر">
+                                <h3>ملطف جو باللافندر</h3>
+                                <p>رائحة هادئة ومنعشة</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="ملطف جو بالعود">
+                                <h3>ملطف جو بالعود</h3>
+                                <p>رائحة عود دافئة</p>
+                                <span class="badge badge-price">3,000 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="ملطف جو بالمسك">
+                                <h3>ملطف جو بالمسك</h3>
+                                <p>رائحة مسك مميزة</p>
+                                <span class="badge badge-price">3,500 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="ملطف جو بالياسمين">
+                                <h3>ملطف جو بالياسمين</h3>
+                                <p>رائحة زهرية لطيفة</p>
+                                <span class="badge badge-price">2,000 ريال</span>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="../img/perfume.jpg" alt="ملطف جو فاخر">
+                                <h3>ملطف جو فاخر</h3>
+                                <p>تركيبة عطرية مميزة</p>
+                                <span class="badge badge-price">4,000 ريال</span>
+                            </div>
+
+                        </div>
+
+                        <button class="category-slider-btn"
+                            onclick="moveCategoryProducts('airFreshenersProducts', 1)"
+                            aria-label="المنتجات التالية">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h3>متجر بشار</h3>
+
+                <p>
+                    متجر متنوع يوفر مجموعة من المنتجات
+                    التي تناسب احتياجاتكم اليومية.
+                </p>
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>روابط سريعة</h3>
+
+                <a href="index.html">الرئيسية</a>
+                <a href="best-sellers.html">الأكثر مبيعًا</a>
+                <a href="contact.html">تواصل معنا</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>أقسام المتجر</h3>
+
+                <a href="school.html">الأدوات المدرسية</a>
+                <a href="beauty.html">التجميل</a>
+                <a href="perfumes.html">العطور والبخور</a>
+                <a href="gifts.html">الهدايا</a>
+                <a href="watches.html">المطليات والساعات</a>
+                <a href="games.html">الألعاب</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>تواصل معنا</h3>
+
+                <p style="direction:ltr;">
+                    770 000 867
+                    <i class="fa-solid fa-phone"></i>
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    صنعاء-شملان امام بنك الكريمي
+                </p>
+
+                <div class="social-icons">
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-messenger"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 متجر بشار | جميع الحقوق محفوظة
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

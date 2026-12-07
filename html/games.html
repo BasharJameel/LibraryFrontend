@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الألعاب | متجر بشار</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-ar">متجر بشار</span>
+                <span class="logo-en">BASHAR STORE</span>
+            </a>
+
+            <button class="menu-btn" onclick="openMenu()">☰</button>
+
+            <nav class="side-menu" id="sideMenu">
+                <button class="close-btn" onclick="closeMenu()">×</button>
+
+                <ul class="nav-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="best-sellers.html">الأكثر مبيعًا</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                    <li><a href="login.html">تسجيل الدخول</a></li>
+                    <li><a href="register.html" class="register-link">إنشاء حساب</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+        <main>
+
+        <section class="category-page">
+
+            <div class="section-title">
+                <h2>قسم الألعاب</h2>
+                <p>اكتشف مجموعة متنوعة من الألعاب المناسبة للأطفال ومختلف الأعمار والاهتمامات</p>
+            </div>
+
+            <!-- التصنيفات الفرعية -->
+
+            <div class="school-subcategories">
+<a href="#kids"><i class="fa-solid fa-puzzle-piece"></i><span>ألعاب الأطفال</span></a>
+<a href="#educational"><i class="fa-solid fa-book-open"></i><span>ألعاب تعليمية</span></a>
+<a href="#cars"><i class="fa-solid fa-car"></i><span>ألعاب السيارات</span></a>
+<a href="#electronic"><i class="fa-solid fa-gamepad"></i><span>الألعاب الإلكترونية</span></a>
+<a href="#puzzles"><i class="fa-solid fa-brain"></i><span>ألعاب الذكاء</span></a>
+<a href="#outdoor"><i class="fa-solid fa-futbol"></i><span>ألعاب خارجية</span></a>
+</div>
+
+
+            <section class="category-products">
+
+                <section class="category-product-section">
+
+                    <div class="category-section-title" id="kids">
+                        <h2>ألعاب الأطفال</h2>
+                    </div>
+
+                    <div class="category-products-container">
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('kidsProducts', -1)"
+                            aria-label="المنتجات السابقة">
+                            &#10094;
+                        </button>
+
+                        <div class="category-products-grid" id="kidsProducts">
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="سيارة لعبة صغيرة">
+                                <h3>سيارة لعبة ممتعة ومناسبة للأطفال</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">1000 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="مكعبات بناء ملونة">
+                                <h3>مكعبات ملونة لتنمية مهارات التركيب</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">1500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="مجموعة ألعاب تركيب">
+                                <h3>مجموعة ألعاب تركيب ممتعة للأطفال</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">2000 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="شاحنة ألعاب صغيرة">
+                                <h3>شاحنة لعبة بتصميم ممتع</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">2500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="مجموعة حيوانات بلاستيكية">
+                                <h3>مجموعة حيوانات للعب والتعلم</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">3000 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="دمية أطفال لطيفة">
+                                <h3>دمية مناسبة للعب الأطفال</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">3500 ريال</span>
+                            </div>
+                            </div>
+
+                        </div>
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('kidsProducts', 1)"
+                            aria-label="المنتجات التالية">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </section>
+
+                <section class="category-product-section">
+
+                    <div class="category-section-title" id="educational">
+                        <h2>ألعاب تعليمية</h2>
+                    </div>
+
+                    <div class="category-products-container">
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('educationalProducts', -1)"
+                            aria-label="المنتجات السابقة">
+                            &#10094;
+                        </button>
+
+                        <div class="category-products-grid" id="educationalProducts">
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="لعبة تعليم الأرقام">
+                                <h3>لعبة تساعد الأطفال على تعلم الأرقام</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">1000 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="بطاقات تعليمية">
+                                <h3>بطاقات تعليمية لتنمية المعرفة والذاكرة</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">1500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="لوح رسم وتعليمي">
+                                <h3>لوح للرسم والتعلم بطريقة ممتعة</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">2000 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="مكعبات الحروف">
+                                <h3>مكعبات لتعلم الحروف والكلمات</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">2500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="لعبة تعليم الألوان">
+                                <h3>لعبة ممتعة لتعلم الألوان</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">3000 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="كتاب أنشطة تفاعلي">
+                                <h3>كتاب أنشطة تفاعلية للأطفال</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">3500 ريال</span>
+                            </div>
+                            </div>
+
+                        </div>
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('educationalProducts', 1)"
+                            aria-label="المنتجات التالية">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </section>
+
+                <section class="category-product-section">
+
+                    <div class="category-section-title" id="cars">
+                        <h2>ألعاب السيارات</h2>
+                    </div>
+
+                    <div class="category-products-container">
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('carsProducts', -1)"
+                            aria-label="المنتجات السابقة">
+                            &#10094;
+                        </button>
+
+                        <div class="category-products-grid" id="carsProducts">
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="سيارة سباق">
+                                <h3>سيارة لعبة لمحبي السباقات</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">1500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="سيارة شرطة">
+                                <h3>سيارة شرطة لعبة بتصميم ممتع</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">2000 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="شاحنة نقل">
+                                <h3>شاحنة لعبة مناسبة للأطفال</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">2500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="قطار ألعاب">
+                                <h3>قطار لعبة ممتع وسهل الاستخدام</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">3000 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="مجموعة سيارات صغيرة">
+                                <h3>مجموعة متنوعة من السيارات الصغيرة</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">3500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="سيارة دفع وحركة">
+                                <h3>سيارة لعبة للحركة واللعب</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">4000 ريال</span>
+                            </div>
+                            </div>
+
+                        </div>
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('carsProducts', 1)"
+                            aria-label="المنتجات التالية">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </section>
+
+                <section class="category-product-section">
+
+                    <div class="category-section-title" id="electronic">
+                        <h2>الألعاب الإلكترونية</h2>
+                    </div>
+
+                    <div class="category-products-container">
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('electronicProducts', -1)"
+                            aria-label="المنتجات السابقة">
+                            &#10094;
+                        </button>
+
+                        <div class="category-products-grid" id="electronicProducts">
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="جهاز ألعاب محمول">
+                                <h3>جهاز ألعاب صغير للترفيه</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">2000 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="سيارة تحكم عن بعد">
+                                <h3>سيارة تعمل بالتحكم عن بعد</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">2500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="لعبة إلكترونية تعليمية">
+                                <h3>لعبة إلكترونية تجمع بين التعلم والمرح</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">3000 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="روبوت تفاعلي">
+                                <h3>روبوت لعبة تفاعلي للأطفال</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">3500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="لعبة سباق إلكترونية">
+                                <h3>لعبة سباق ممتعة ومسلية</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">4000 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="جهاز ألعاب للأطفال">
+                                <h3>جهاز ألعاب مناسب للأطفال</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">5000 ريال</span>
+                            </div>
+                            </div>
+
+                        </div>
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('electronicProducts', 1)"
+                            aria-label="المنتجات التالية">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </section>
+
+                <section class="category-product-section">
+
+                    <div class="category-section-title" id="puzzles">
+                        <h2>ألعاب الذكاء</h2>
+                    </div>
+
+                    <div class="category-products-container">
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('puzzlesProducts', -1)"
+                            aria-label="المنتجات السابقة">
+                            &#10094;
+                        </button>
+
+                        <div class="category-products-grid" id="puzzlesProducts">
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="لغز خشبي">
+                                <h3>لغز لتنمية التفكير والتركيز</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">1000 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="لعبة المتاهة">
+                                <h3>لعبة تساعد على تنمية مهارات التفكير</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">1500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="بازل للأطفال">
+                                <h3>بازل ممتع ومناسب للأطفال</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">2000 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="لعبة الذاكرة">
+                                <h3>لعبة لتنمية الذاكرة والتركيز</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">2500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="مكعب الذكاء">
+                                <h3>لعبة تحدي ممتعة لعشاق الألغاز</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">3000 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="لعبة تركيب الأشكال">
+                                <h3>لعبة لتنمية التفكير وحل المشكلات</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">3500 ريال</span>
+                            </div>
+                            </div>
+
+                        </div>
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('puzzlesProducts', 1)"
+                            aria-label="المنتجات التالية">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </section>
+
+                <section class="category-product-section">
+
+                    <div class="category-section-title" id="outdoor">
+                        <h2>ألعاب خارجية</h2>
+                    </div>
+
+                    <div class="category-products-container">
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('outdoorProducts', -1)"
+                            aria-label="المنتجات السابقة">
+                            &#10094;
+                        </button>
+
+                        <div class="category-products-grid" id="outdoorProducts">
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="كرة أطفال">
+                                <h3>كرة مناسبة للعب في الهواء الطلق</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">1000 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="طقم ريشة وكرة">
+                                <h3>طقم رياضي ممتع للأطفال</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">1500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="لعبة حلقات خارجية">
+                                <h3>لعبة حلقات مناسبة للحدائق والساحات</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">2000 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="مسدس فقاعات">
+                                <h3>لعبة فقاعات ممتعة للأطفال</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">2500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="طائرة ورقية">
+                                <h3>طائرة ورقية مناسبة للأنشطة الخارجية</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">3000 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="طقم ألعاب حديقة">
+                                <h3>مجموعة ألعاب مناسبة للحديقة</h3>
+<p>منتج مميز من قسم الألعاب</p>
+<span class="badge badge-price">4000 ريال</span>
+                            </div>
+                            </div>
+
+                        </div>
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('outdoorProducts', 1)"
+                            aria-label="المنتجات التالية">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+
+    </main>
+
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h3>متجر بشار</h3>
+
+                <p>
+                    متجر متنوع يوفر مجموعة من المنتجات
+                    التي تناسب احتياجاتكم اليومية.
+                </p>
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>روابط سريعة</h3>
+
+                <a href="index.html">الرئيسية</a>
+                <a href="best-sellers.html">الأكثر مبيعًا</a>
+                <a href="contact.html">تواصل معنا</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>أقسام المتجر</h3>
+
+                <a href="school.html">الأدوات المدرسية</a>
+                <a href="beauty.html">التجميل</a>
+                <a href="perfumes.html">العطور والبخور</a>
+                <a href="games.html">الألعاب</a>
+                <a href="watches.html">المطليات والساعات</a>
+                
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>تواصل معنا</h3>
+
+                <p style="direction:ltr;">
+                    770 000 867
+                    <i class="fa-solid fa-phone"></i>
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    صنعاء-شملان امام بنك الكريمي
+                </p>
+
+                <div class="social-icons">
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-messenger"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 متجر بشار | جميع الحقوق محفوظة
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

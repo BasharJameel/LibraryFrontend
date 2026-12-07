@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التجميل | متجر بشار</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-ar">متجر بشار</span>
+                <span class="logo-en">BASHAR STORE</span>
+            </a>
+
+            <button class="menu-btn" onclick="openMenu()">☰</button>
+
+            <nav class="side-menu" id="sideMenu">
+                <button class="close-btn" onclick="closeMenu()">×</button>
+
+                <ul class="nav-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="best-sellers.html">الأكثر مبيعًا</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                    <li><a href="login.html">تسجيل الدخول</a></li>
+                    <li><a href="register.html" class="register-link">إنشاء حساب</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+        <main>
+
+        <section class="category-page">
+
+            <div class="section-title">
+                <h2>قسم التجميل</h2>
+                <p>اكتشف مجموعة متنوعة من منتجات التجميل والعناية</p>
+            </div>
+
+          
+
+            <div class="school-subcategories">
+
+                <a href="#face">
+                    <i class="fa-solid fa-face-smile"></i>
+                    <span>مستحضرات الوجه</span>
+                </a>
+                <a href="#lips">
+                    <i class="fa-solid fa-paintbrush"></i>
+                    <span>مستحضرات الشفاه</span>
+                </a>
+                <a href="#eyes">
+                    <i class="fa-solid fa-eye"></i>
+                    <span>مستحضرات العيون</span>
+                </a>
+                <a href="#skin">
+                    <i class="fa-solid fa-spa"></i>
+                    <span>العناية بالبشرة</span>
+                </a>
+                <a href="#hair">
+                    <i class="fa-solid fa-scissors"></i>
+                    <span>العناية بالشعر</span>
+                </a>
+                <a href="#tools">
+                    <i class="fa-solid fa-brush"></i>
+                    <span>أدوات التجميل</span>
+                </a>
+
+            </div>
+
+
+            <section class="category-products">
+
+                <!-- مستحضرات الوجه -->
+
+                <section class="category-product-section">
+
+                    <div class="category-section-title" id="face">
+                        <h2>مستحضرات الوجه</h2>
+                    </div>
+
+                    <div class="category-products-container">
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('faceProducts', -1)"
+                            aria-label="المنتجات السابقة">
+                            &#10094;
+                        </button>
+
+                        <div class="category-products-grid" id="faceProducts">
+
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="كريم أساس">
+                                <h3>كريم أساس</h3>
+                                <p>منتج تجميلي للوجه</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="بودرة للوجه">
+                                <h3>بودرة للوجه</h3>
+                                <p>منتج تجميلي للوجه</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="كونسيلر">
+                                <h3>كونسيلر</h3>
+                                <p>منتج تجميلي للوجه</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="بلاشر">
+                                <h3>بلاشر</h3>
+                                <p>منتج تجميلي للوجه</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="هايلايتر">
+                                <h3>هايلايتر</h3>
+                                <p>منتج تجميلي للوجه</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="برايمر">
+                                <h3>برايمر</h3>
+                                <p>منتج تجميلي للوجه</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+
+                        </div>
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('faceProducts', 1)"
+                            aria-label="المنتجات التالية">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </section>
+              
+
+                <section class="category-product-section">
+
+                    <div class="category-section-title" id="lips">
+                        <h2>مستحضرات الشفاه</h2>
+                    </div>
+
+                    <div class="category-products-container">
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('lipsProducts', -1)"
+                            aria-label="المنتجات السابقة">
+                            &#10094;
+                        </button>
+
+                        <div class="category-products-grid" id="lipsProducts">
+
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="أحمر شفاه">
+                                <h3>أحمر شفاه</h3>
+                                <p>منتج تجميلي للشفاه</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="ملمع شفاه">
+                                <h3>ملمع شفاه</h3>
+                                <p>منتج تجميلي للشفاه</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="قلم تحديد الشفاه">
+                                <h3>قلم تحديد الشفاه</h3>
+                                <p>منتج تجميلي للشفاه</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="مرطب شفاه">
+                                <h3>مرطب شفاه</h3>
+                                <p>منتج للعناية بالشفاه</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="طقم شفاه">
+                                <h3>طقم شفاه</h3>
+                                <p>مجموعة تجميلية</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="أحمر شفاه سائل">
+                                <h3>أحمر شفاه سائل</h3>
+                                <p>منتج تجميلي للشفاه</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+
+                        </div>
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('lipsProducts', 1)"
+                            aria-label="المنتجات التالية">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </section>
+                <!-- مستحضرات العيون -->
+
+                <section class="category-product-section">
+
+                    <div class="category-section-title" id="eyes">
+                        <h2>مستحضرات العيون</h2>
+                    </div>
+
+                    <div class="category-products-container">
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('eyesProducts', -1)"
+                            aria-label="المنتجات السابقة">
+                            &#10094;
+                        </button>
+
+                        <div class="category-products-grid" id="eyesProducts">
+
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="كحل">
+                                <h3>كحل</h3>
+                                <p>منتج تجميلي للعيون</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="ماسكارا">
+                                <h3>ماسكارا</h3>
+                                <p>منتج تجميلي للعيون</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="آيشادو">
+                                <h3>آيشادو</h3>
+                                <p>ألوان متنوعة للعيون</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="آيلاينر">
+                                <h3>آيلاينر</h3>
+                                <p>منتج تجميلي للعيون</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="قلم حواجب">
+                                <h3>قلم حواجب</h3>
+                                <p>منتج لتحديد الحواجب</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="طقم مكياج عيون">
+                                <h3>طقم مكياج عيون</h3>
+                                <p>مجموعة تجميلية</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+
+                        </div>
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('eyesProducts', 1)"
+                            aria-label="المنتجات التالية">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </section>
+                <!-- العناية بالبشرة -->
+
+                <section class="category-product-section">
+
+                    <div class="category-section-title" id="skin">
+                        <h2>العناية بالبشرة</h2>
+                    </div>
+
+                    <div class="category-products-container">
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('skinProducts', -1)"
+                            aria-label="المنتجات السابقة">
+                            &#10094;
+                        </button>
+
+                        <div class="category-products-grid" id="skinProducts">
+
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="غسول الوجه">
+                                <h3>غسول الوجه</h3>
+                                <p>للعناية بالبشرة</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="كريم مرطب">
+                                <h3>كريم مرطب</h3>
+                                <p>للعناية بالبشرة</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="واقي الشمس">
+                                <h3>واقي الشمس</h3>
+                                <p>للعناية بالبشرة</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="ماسك للوجه">
+                                <h3>ماسك للوجه</h3>
+                                <p>للعناية بالبشرة</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="سيروم">
+                                <h3>سيروم</h3>
+                                <p>للعناية بالبشرة</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="كريم للعناية بالبشرة">
+                                <h3>كريم للعناية بالبشرة</h3>
+                                <p>منتج للعناية</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+
+                        </div>
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('skinProducts', 1)"
+                            aria-label="المنتجات التالية">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </section>
+                <!-- العناية بالشعر -->
+
+                <section class="category-product-section">
+
+                    <div class="category-section-title" id="hair">
+                        <h2>العناية بالشعر</h2>
+                    </div>
+
+                    <div class="category-products-container">
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('hairProducts', -1)"
+                            aria-label="المنتجات السابقة">
+                            &#10094;
+                        </button>
+
+                        <div class="category-products-grid" id="hairProducts">
+
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="شامبو">
+                                <h3>شامبو</h3>
+                                <p>للعناية بالشعر</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="بلسم">
+                                <h3>بلسم</h3>
+                                <p>للعناية بالشعر</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="زيت شعر">
+                                <h3>زيت شعر</h3>
+                                <p>للعناية بالشعر</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="كريم شعر">
+                                <h3>كريم شعر</h3>
+                                <p>للعناية بالشعر</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="ماسك الشعر">
+                                <h3>ماسك الشعر</h3>
+                                <p>للعناية بالشعر</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="فرشاة شعر">
+                                <h3>فرشاة شعر</h3>
+                                <p>أداة للعناية بالشعر</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+
+                        </div>
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('hairProducts', 1)"
+                            aria-label="المنتجات التالية">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </section>
+                <!-- أدوات التجميل -->
+
+                <section class="category-product-section">
+
+                    <div class="category-section-title" id="tools">
+                        <h2>أدوات التجميل</h2>
+                    </div>
+
+                    <div class="category-products-container">
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('toolsProducts', -1)"
+                            aria-label="المنتجات السابقة">
+                            &#10094;
+                        </button>
+
+                        <div class="category-products-grid" id="toolsProducts">
+
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="فرش المكياج">
+                                <h3>فرش المكياج</h3>
+                                <p>أدوات تجميل</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="إسفنجة المكياج">
+                                <h3>إسفنجة المكياج</h3>
+                                <p>أدوات تجميل</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="مرآة">
+                                <h3>مرآة</h3>
+                                <p>أداة تجميل</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="مقص صغير">
+                                <h3>مقص صغير</h3>
+                                <p>أداة تجميل</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="مبرد أظافر">
+                                <h3>مبرد أظافر</h3>
+                                <p>أداة للعناية بالأظافر</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+                            <div class="product-card">
+                                <img src="../img/books.jpg" alt="طقم أدوات تجميل">
+                                <h3>طقم أدوات تجميل</h3>
+                                <p>مجموعة أدوات تجميل</p>
+                                <span class="badge badge-price">2,500 ريال</span>
+                            </div>
+
+                        </div>
+
+                        <button
+                            class="category-slider-btn"
+                            onclick="moveCategoryProducts('toolsProducts', 1)"
+                            aria-label="المنتجات التالية">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h3>متجر بشار</h3>
+
+                <p>
+                    متجر متنوع يوفر مجموعة من المنتجات
+                    التي تناسب احتياجاتكم اليومية.
+                </p>
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>روابط سريعة</h3>
+
+                <a href="index.html">الرئيسية</a>
+                <a href="best-sellers.html">الأكثر مبيعًا</a>
+                <a href="contact.html">تواصل معنا</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>أقسام المتجر</h3>
+
+                <a href="school.html">الأدوات المدرسية</a>
+                <a href="beauty.html">التجميل</a>
+                <a href="perfumes.html">العطور والبخور</a>
+                <a href="gifts.html">الهدايا</a>
+                <a href="watches.html">المطليات والساعات</a>
+                <a href="games.html">الألعاب</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>تواصل معنا</h3>
+
+                <p style="direction:ltr;">
+                    770 000 867
+                    <i class="fa-solid fa-phone"></i>
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    صنعاء-شملان امام بنك الكريمي
+                </p>
+
+                <div class="social-icons">
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-messenger"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 متجر بشار | جميع الحقوق محفوظة
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../js/script.js"></script>
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>
